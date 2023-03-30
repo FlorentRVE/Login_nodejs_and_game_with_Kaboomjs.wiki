@@ -1,47 +1,47 @@
 
-Sommaire
+## Sommaire
 
-    1. Structure et fonctionnement du projet
+###    1. Structure et fonctionnement du projet
 Présentation du projet
 
-    2. Frontend : Base html / css avec utilisation de Tailwindcss
+###     2. Frontend : Base html / css avec utilisation de Tailwindcss
 
 Structure html de base 3 pages : index, signup, login
 Installation de tailwindcss (détailler)
 Utilisation basique Tailwindcss
 
-    3. Backend : Nodejs et express
+###     3. Backend : Nodejs et express
 
 Installation Nodejs et express
 Mise en place de l’api
 Configuration server > app > route > model > controller
 Test avec Postman
 
-    4. Frontend : ajout du JS pour appeler L’API et récupérer/envoyer données
+###     4. Frontend : ajout du JS pour appeler L’API et récupérer/envoyer les données
 
-    5. Création du jeu avec Kaboom JS
+###     5. Création du jeu avec Phaser
 
 
 
-1) Structure et fonctionnement du projet
+## 1) Structure et fonctionnement du projet
 
 L’utilisateur arrive sur une page d’accueil qui redirige vers une page de connexion. 
 
-La page de connexion demande un couple d’identifiant ( Pseudo/Mot de passe).
+La page de connexion demande un couple d’identifiant (Pseudo/Mot de passe).
 Les identifiants sont prédéfinis dans la partie Backend.
-Un appel de l’API avec le verbe POST permet d’envoyer les identifiants rentrés en input et de vérifier si ils sont présent dans la base de donnée (Ici un fichier JSON).
+Un appel de l’API avec le verbe POST permet d’envoyer les identifiants rentrés en input et de vérifier s'ils sont présents dans la base de donnée (Ici un fichier JSON).
 
-Si les identifiant sont bien présent dans la BDD, l’utilisateur est redirigé vers une page permettant de sélectionner son personnage.
+Si les identifiants sont bien présents dans la BDD, l’utilisateur est redirigé vers une page permettant de sélectionner son personnage.
 Les personnages sont aussi prédéfinis dans un fichier JSON dans le backend.
 Au chargement de la page, un appel GET est utilisé pour récupérer les informations des personnages et les afficher dynamiquement grâce au DOM.
 
-En cliquant sur un personnage on est redirigé vers la page du jeu ou celui ci se lance avec le dit personnage.
-Le jeu est crée en utilisant Kaboom,js, une librairie Javascript permettant la création simple de jeux.
+En cliquant sur un personnage, on est redirigé vers la page du jeu ou celui-ci se lance avec ledit personnage.
+Le jeu est créé en utilisant Kaboom,js, une librairie Javascript permettant la création simple de jeux.
 
 
-2) Frontend : HTML et CSS de base avec TailwindCSS
+## 2) Frontend : HTML et CSS de base avec TailwindCSS
 
-1) Structure HTML :
+### 1) Structure HTML :
 
     • Page d’accueil : index.html
     • Page de connexion : login.html
@@ -50,7 +50,7 @@ Le jeu est crée en utilisant Kaboom,js, une librairie Javascript permettant la 
 
 
 
-2) Partie CSS : TailwindCSS
+### 2) Partie CSS : TailwindCSS
 
 Un framework « utility-first » permettant de définir des composants et design grâce à des classes prédéfinis.
 
@@ -83,15 +83,7 @@ Ce fichier CSS contient un reset de base. Par la suite à chaque utilisation de 
 Le « --watch » permet de rester à l’écoute des changements et modifier le fichier CSS dynamiquement.
 
 
-
-
 ![image](https://user-images.githubusercontent.com/108260642/228917867-fd6a7f5a-a686-4776-84c2-049b1d3851c8.png)
-
-
-
-
-
-
 
 
 On se retrouve alors avec cette structure. 
@@ -99,28 +91,17 @@ On se retrouve alors avec cette structure.
 Le fichier gitignore permet de définir quelles fichiers on ne veut pas uploader sur GitHub. Ici on y ajoute « Node_modules » car volumineux.
 
 
-3) Backend : Nodejs et Express
+## 3) Backend : Nodejs et Express
 
 Ici on va créer notre API appelé par le Front pour afficher les personnages et vérifier l’utilisateur.
 
-1) NodeJS:
+### 1) NodeJS:
 
 Node est le runtime qui permet d'écrire toutes nos tâches côté serveur, en JavaScript. Node ajoute également des fonctionnalités que le JavaScript du navigateur standard ne possède pas, comme par exemple l'accès au système de fichiers local 
 
 Installation  de NodeJS:
 
-
-
 ![image](https://user-images.githubusercontent.com/108260642/228917886-2bf260aa-862a-4442-bac5-2b55e3a6b2c5.png)
-
-
-
-
-
-
-
-
-
 
 
 Direction le site officiel de Nodejs pour télécharger la dernière version.
@@ -140,24 +121,12 @@ On peut appuyer entrée pour passer toutes les question sauf à la question « 
 
 Cela va créer un fichier package,json dans lequel on retrouvera les détails des dépendances utilisé dans notre projet.
 
-
-
-
-
-
-
 ![image](https://user-images.githubusercontent.com/108260642/228917927-889abdcb-6599-49f6-9108-79709b68435c.png)
-
-
-
-
-
-
 
 
 Ce point d’entrée server.js est le fichier JS à partir duquel l’exécution commence.
 
-2) Express:
+### 2) Express:
 
 Express est un framework reposant sur Node, qui facilite la création et la gestion des serveurs Node 
 
@@ -209,11 +178,5 @@ Cela permet d’avoir un code mieux organisé et plus lisible surtout quand on a
 
 On aura donc en résumé une structure comme tel :
 
-
-
 ![image](https://user-images.githubusercontent.com/108260642/228917964-19909ae1-19fe-4a5a-9090-bfcd83903640.png)
-
-
-
-
 
