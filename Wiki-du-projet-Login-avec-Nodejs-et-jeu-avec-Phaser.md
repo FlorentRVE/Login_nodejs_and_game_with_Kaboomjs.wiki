@@ -21,8 +21,6 @@ Test avec Postman
 
 ###     5. Création du jeu avec Phaser
 
-
-
 ## 1) Structure et fonctionnement du projet
 
 L’utilisateur arrive sur une page d’accueil qui redirige vers une page de connexion. 
@@ -57,10 +55,14 @@ Un framework « utility-first » permettant de définir des composants et desi
 Installation via NPM (On aura déjà installé Nodejs à ce stade):
 
 Commande pour installer via npm
+```javascript
 npm install -D tailwindcss
+```
 
 Commande pour créer le fichier ‘tailwind.config.js’
+```javascript
 npx tailwindcss init
+```
 
 Le fichier tailwind.config.js permet de faire la configuration
 Dans la partie content on va y mettre le chemin des fichiers à surveiller
@@ -68,12 +70,16 @@ Dans la partie content on va y mettre le chemin des fichiers à surveiller
 ![image](https://user-images.githubusercontent.com/108260642/228917736-8de6f26c-00ed-476a-8fa2-6543cb345c8c.png)
 
 On crée ensuite un fichier style.css dans un dossier css où on collera :
+```css
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+```
 Ces directives vont représenter toutes les classes utilitaires , composant etc que l’on peut utiliser avec Tailwind
 On exécute ensuite la commande suivante :
+```javascript
 npx tailwindcss -i ./css/style.css -o ./dist/style.css –watch
+```
 Elle va scanner notre fichier style.css contenant les directives en input et ressortir un fichier CSS en output dans un dossier dist créer automatiquement, qu’on utilisera sur nos pages.
 
 ![image](https://user-images.githubusercontent.com/108260642/228917848-54bf4fc6-375e-4afe-971e-2cf73f5aa1fd.png)
@@ -106,16 +112,17 @@ Installation  de NodeJS:
 
 Direction le site officiel de Nodejs pour télécharger la dernière version.
 Pour vérifier sa version de node on utilisera les commandes suivantes :
-
+```javascript
 node -v
-ou
-node --version
+```
 
 Initier son projet:
 
 Une fois Node installé et avec lui NPM, on va pouvoir initier notre projet.
 Pour cela on exécute la commande :
+```javascript
 npm init
+```
 
 On peut appuyer entrée pour passer toutes les question sauf à la question « définir un point d’entrée » on choisi server.js (que l’on va créer ensuite).
 
@@ -132,11 +139,13 @@ Express est un framework reposant sur Node, qui facilite la création et la g
 
 Installation  d’Express:
 
+```javascript
 npm install express
+```
 
 Une fois installé, on crée un fichier app.js qui contiendra notre application Express.
 
-A ce stade on a nos 2 fichiers server.js et app.js.
+À ce stade, on a nos 2 fichiers server.js et app.js.
 
 On va voir comment va se structurer notre API par la suite.
 
@@ -152,12 +161,13 @@ Par la suite on séparera la logique de notre application app elle-même en plus
 Le Routage fait référence à la définition de points finaux d’application (URI) et à la façon dont ils répondent aux demandes client.
 
 Exemple :
-
+```javascript
  app.get('/exemple', function afficher (req, res) {
   res.send('Hello World!');
 });
-Exécute la fonction afficher si il y a une requête GET à l’adresse ‘ /exemple’
+```
 
+Exécute la fonction afficher si il y a une requête GET à l’adresse ‘ /exemple’
 
     • Un dossier Controller qui va contenir les middlewares  qu’on aura aussi défini et qui seront liés à une route.
 Les middlewares sont des fonctions qui peuvent accéder à la requête HTTP (l’objet Request (req)) et permet d’établir les réponses à ces requêtes (l’objet Response (res)). 
@@ -165,8 +175,9 @@ Les middlewares sont des fonctions qui peuvent accéder à la requête HTTP (l�
 Ainsi pour reprendre l’exemple précédent on aura :
 
 Exemple :
-
+```javascript
  app.get('/exemple', fichierController.afficher);
+```
 
 La fonction « afficher » (que l’on peut maintenant appeller middleware vu que c’est le bon terme) est alors défini dans un fichier séparé fichierController.
 Fichier que l’on va importer pour pouvoir l’utiliser.
