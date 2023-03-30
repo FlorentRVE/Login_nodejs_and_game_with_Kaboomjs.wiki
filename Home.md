@@ -1,5 +1,3 @@
-Projet Game
-
 
 Sommaire
 
@@ -67,14 +65,7 @@ npx tailwindcss init
 Le fichier tailwind.config.js permet de faire la configuration
 Dans la partie content on va y mettre le chemin des fichiers à surveiller
 
-
-
-
-
-
-
-
-
+![image](https://user-images.githubusercontent.com/108260642/228917736-8de6f26c-00ed-476a-8fa2-6543cb345c8c.png)
 
 On crée ensuite un fichier style.css dans un dossier css où on collera :
 @tailwind base;
@@ -85,12 +76,16 @@ On exécute ensuite la commande suivante :
 npx tailwindcss -i ./css/style.css -o ./dist/style.css –watch
 Elle va scanner notre fichier style.css contenant les directives en input et ressortir un fichier CSS en output dans un dossier dist créer automatiquement, qu’on utilisera sur nos pages.
 
+![image](https://user-images.githubusercontent.com/108260642/228917848-54bf4fc6-375e-4afe-971e-2cf73f5aa1fd.png)
+
+
 Ce fichier CSS contient un reset de base. Par la suite à chaque utilisation de Tailwind dans le code HTML, ce code sera modifier dynamiquement et le nouveau css sera ajouté à la suite du reset.
 Le « --watch » permet de rester à l’écoute des changements et modifier le fichier CSS dynamiquement.
 
 
 
 
+![image](https://user-images.githubusercontent.com/108260642/228917867-fd6a7f5a-a686-4776-84c2-049b1d3851c8.png)
 
 
 
@@ -116,6 +111,7 @@ Installation  de NodeJS:
 
 
 
+![image](https://user-images.githubusercontent.com/108260642/228917886-2bf260aa-862a-4442-bac5-2b55e3a6b2c5.png)
 
 
 
@@ -150,6 +146,7 @@ Cela va créer un fichier package,json dans lequel on retrouvera les détails de
 
 
 
+![image](https://user-images.githubusercontent.com/108260642/228917927-889abdcb-6599-49f6-9108-79709b68435c.png)
 
 
 
@@ -214,6 +211,7 @@ On aura donc en résumé une structure comme tel :
 
 
 
+![image](https://user-images.githubusercontent.com/108260642/228917964-19909ae1-19fe-4a5a-9090-bfcd83903640.png)
 
 
 
