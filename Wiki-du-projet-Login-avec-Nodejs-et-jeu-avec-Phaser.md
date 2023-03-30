@@ -1,6 +1,8 @@
 
 ## Sommaire
 
+***
+
 ###    1. Structure et fonctionnement du projet
 Présentation du projet
 
@@ -21,6 +23,8 @@ Test avec Postman
 
 ###     5. Création du jeu avec Phaser
 
+***
+
 ## 1) Structure et fonctionnement du projet
 
 L’utilisateur arrive sur une page d’accueil qui redirige vers une page de connexion. 
@@ -36,6 +40,7 @@ Au chargement de la page, un appel GET est utilisé pour récupérer les informa
 En cliquant sur un personnage, on est redirigé vers la page du jeu ou celui-ci se lance avec ledit personnage.
 Le jeu est créé en utilisant Kaboom,js, une librairie Javascript permettant la création simple de jeux.
 
+***
 
 ## 2) Frontend : HTML et CSS de base avec TailwindCSS
 
@@ -96,6 +101,7 @@ On se retrouve alors avec cette structure.
 « Node_modules » et les autres fichiers ont été généré automatiquement lors de l’installation de Tailwind via NPM. 
 Le fichier gitignore permet de définir quelles fichiers on ne veut pas uploader sur GitHub. Ici on y ajoute « Node_modules » car volumineux.
 
+***
 
 ## 3) Backend : Nodejs et Express
 
